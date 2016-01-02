@@ -19,4 +19,4 @@ Many of the functionalities include:
 * Setting Image Fill
 * Setting Slider Value
 
-As such, you can derive from this class to provide more custom functionalities, while still keeping all of the core functionalities of UISCreen.
+As such, you can derive from this class to provide more custom functionalities, while still keeping all of the core functionalities of UIScreen.
