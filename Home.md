@@ -1,11 +1,10 @@
-Welcome to the Unity_UI wiki!
+# **Welcome to the Unity-UI-Framework wiki!**
 
-Unity_UI is my own personal UI Framework for Unity. The goal of this framework is to provide Unity users a simple way to control their User Interfaces on Unity.
+This framework provides basic functionalities to control when UI Elements should appear and can organize your code. As such, this framework is primarily built for beginners who are easing they're way into using Unity's UI System.
 
 The actions in this UI Framework provides:
-* Closing
-* Opening
+* Closing Screens
+* Opening Screens
 * Setting Text
 * Setting Image Fill
 * Setting Slider Values
-* More Functionalities will be provided!
